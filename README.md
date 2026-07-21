@@ -6,7 +6,7 @@ This project is an interactive Hospital Analytics Dashboard built using Power BI
 
 The objective of this project is to transform raw hospital data into meaningful insights through interactive dashboards. It allows users to monitor hospital performance, identify trends, and explore detailed records using filters and visualizations.
 
-📂 Dataset
+📂 Dataset 
 
 The project uses a hospital management dataset containing information about:
 
